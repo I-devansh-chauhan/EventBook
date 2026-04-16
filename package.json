@@ -1,0 +1,11 @@
+{
+  "name": "eventbook-root",
+  "version": "1.0.0",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client/event_book",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client/event_book\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
